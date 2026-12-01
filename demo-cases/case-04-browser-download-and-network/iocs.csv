@@ -1,0 +1,6 @@
+type,value,source,confidence
+domain,evil.example,demo: download host,0.8
+domain,c2.example,demo: TLS server name,0.8
+ip,203.0.113.10,demo: download server,0.8
+ip,203.0.113.20,demo: TLS server,0.8
+url,http://evil.example/payload.exe,demo: downloaded file,0.9

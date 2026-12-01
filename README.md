@@ -224,6 +224,18 @@ DFIR_ADMIN_PASSWORD='<admin password>' backend/.venv/Scripts/python scripts/demo
 The script creates the case, uploads and processes every file, and checks that the 10 expected
 alerts fire (`DEMO CHECK PASSED`). The walkthrough explains what to show at each step.
 
+## Load the eight demo cases
+
+[`demo-cases/`](demo-cases/README.md) holds eight ready-made investigations (web server compromise,
+Windows account changes, execution artifacts, browser download, Linux logins, USB disk image,
+collector bundle integrity, web/firewall/CSV logs). All the data is synthetic or public test data.
+After creating the administrator, load them all with one command, then log in and open them from the
+**Cases** page:
+
+```bash
+DFIR_ADMIN_PASSWORD='<admin password>' python demo-cases/load_cases.py --admin-email admin@example.org
+```
+
 ## Documentation
 
 | Document | For |

@@ -1,0 +1,4 @@
+type,value,source,confidence
+ip,203.0.113.50,demo: SSH attempts against web01,0.8
+ip,203.0.113.66,demo: failed login in btmp,0.8
+ip,203.0.113.9,demo: script download host,0.8

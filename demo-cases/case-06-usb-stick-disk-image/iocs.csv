@@ -1,0 +1,2 @@
+type,value,source,confidence
+filename,evil.exe,demo: program name seen in the SYSTEM hive and on the USB stick,0.7

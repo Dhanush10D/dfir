@@ -1,0 +1,3 @@
+type,value,source,confidence
+ip,203.0.113.45,demo: scanning and login attempts in the web and firewall logs,0.9
+ip,198.51.100.23,demo: outbound HTTPS from the workstation,0.8

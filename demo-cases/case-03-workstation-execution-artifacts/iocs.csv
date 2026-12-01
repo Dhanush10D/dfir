@@ -1,0 +1,4 @@
+type,value,source,confidence
+ip,203.0.113.50,demo: remote host in the shortcut arguments,0.8
+filename,evil.exe,demo: unknown binary in the Public profile folder,0.7
+sha1,b653891162a040e1bfe6e436bdcd93827e0c56e5,demo: Amcache SHA-1 of evil.exe,0.9
